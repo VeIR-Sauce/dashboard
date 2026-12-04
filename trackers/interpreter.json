@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "source_revision": "5dc09772c9a5219cd02ca62cf79173dac6ac0a48",
-  "recorded_at": "2026-12-03T17:32:22Z",
-  "veir": "c9ec66ad88aff093448a754ad72e1c4c29d46863",
+  "source_revision": "8532c726fb6ff03a9fad750f655abeaf93792aab",
+  "recorded_at": "2026-12-03T22:33:50Z",
+  "veir": "6af0debb68242ca4ac87d4067a43e52518dc3d73",
   "tests": {
     "clean/alloca": {
       "finished": false,
